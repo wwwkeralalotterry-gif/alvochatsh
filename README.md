@@ -1,3 +1,14 @@
-# Welcome to my Repository!
-
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919709986624)
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0; url=https://wa.me/919709986624">
+    <title>Redirecting to WhatsApp...</title>
+    <script type="text/javascript">
+        window.location.href = "https://wa.me/919709986624";
+    </script>
+</head>
+<body>
+    <p>यदि आप ऑटोमैटिक रीडायरेक्ट नहीं हुए हैं, तो <a href="https://wa.me/919709986624">यहाँ क्लिक करें</a>।</p>
+</body>
+</html>
